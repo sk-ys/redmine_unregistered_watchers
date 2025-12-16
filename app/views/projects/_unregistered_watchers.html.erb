@@ -6,7 +6,7 @@
       <label class="block">
         <%= radio_button_tag 'project[unreg_watchers_all_trackers]', 1, @project.unreg_watchers_all_trackers, :id => 'all_trackers_on',
                              :data => { :disables => '.selected_trackers input' } %>
-        Oui
+        <%= l(:general_text_Yes) %>
       </label>
       <label class="block">
         <%= radio_button_tag 'project[unreg_watchers_all_trackers]', 0, !@project.unreg_watchers_all_trackers, :id => 'all_trackers_off',
