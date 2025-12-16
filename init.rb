@@ -18,7 +18,8 @@ Redmine::Plugin.register :redmine_unregistered_watchers do
   settings :default => { 'emails_signature_for_unregistered_watchers' => "",
                          'emails_footer_for_unregistered_watchers' => "",
                          'unregistered_watchers_label' => "Notifier d'autres personnes",
-                         'status' => []
+                         'status' => [],
+                         'enable_ldap_minequip' => false
   },
            :partial => 'unregistered_watchers/settings'
 end

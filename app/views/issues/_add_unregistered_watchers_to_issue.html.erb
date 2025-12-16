@@ -46,6 +46,7 @@
                       return null;
                   }
               },
+              <% if Setting['plugin_redmine_unregistered_watchers']['enable_ldap_minequip'].to_s == 'true' %>
               ajax: {
                   url: "/ldap_minequip/search.json?key=<%= User.current.api_key %>",
                   dataType: 'json',
@@ -65,6 +66,7 @@
                   },
                   cache: true
               },
+              <% end %>
               minimumInputLenght: 3
           });
 

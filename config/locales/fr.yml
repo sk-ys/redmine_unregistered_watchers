@@ -17,6 +17,7 @@ fr:
   unregistered_watchers_label: "Précisez ici le libellé du champ"
   field_notif_sent_to_unreg_watchers: "Envoyer une notification par email au demandeur "
   setting_emails_signature_for_unregistered_watchers: "Signature ajoutée à la fin de chaque mail, avant le pied de page"
+  setting_enable_ldap_minequip: "Activer l'endpoint LDAP minequip pour la suggestion d'email"
   permission_set_unregistered_watchers_to_issues: "Saisir les observateurs non-inscrits"
   resend_this_mail: "Réémettre ce mail"
   automatic_mail_sent_to_watchers: "Mail automatique envoyé aux adresses des personnes notifiées il y a %{age}"
