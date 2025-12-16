@@ -24,3 +24,4 @@ en:
   permission_resend_unregistered_watchers_notification: "Resend unregistered watchers notification"
   label_show_content_of_the_email: "Show the content of the email"
   label_hide_content_of_the_email: "Hide the content of the email"
+  unregistered_watchers_invalid_email_message: "Please enter a valid email address"

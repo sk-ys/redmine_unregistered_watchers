@@ -32,7 +32,7 @@
               tokenSeparators: [',', ' '],
               language: {
                   noResults: function () {
-                      return "Entrez une adresse email valide";
+                    return "<%= l(:unregistered_watchers_invalid_email_message) %>";
                   }
               },
               createTag: function (query) {

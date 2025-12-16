@@ -1,3 +1,4 @@
+
 fr:
   field_unregistered_watchers: "Observateurs non inscrits"
   project_module_unregistered_watchers: "Observateurs non inscrits"
@@ -24,3 +25,4 @@ fr:
   permission_resend_unregistered_watchers_notification: "Ré-émettre les notifications aux observateurs non inscrits"
   label_show_content_of_the_email: "Voir le contenu du mail"
   label_hide_content_of_the_email: "Masquer le contenu du mail"
+  unregistered_watchers_invalid_email_message: "Entrez une adresse email valide"
