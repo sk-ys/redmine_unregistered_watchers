@@ -2,7 +2,7 @@
   <%= hidden_field_tag 'tab', 'unregistered_watchers' %>
   <div class="box tabular">
     <p>
-      <label>Notification identique pour tous les trackers :</label>
+      <label><%= l(:unregistered_watchers_same_notification_for_all_trackers) %> :</label>
       <label class="block">
         <%= radio_button_tag 'project[unreg_watchers_all_trackers]', 1, @project.unreg_watchers_all_trackers, :id => 'all_trackers_on',
                              :data => { :disables => '.selected_trackers input' } %>
