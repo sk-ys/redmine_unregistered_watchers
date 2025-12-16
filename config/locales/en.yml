@@ -26,3 +26,4 @@ en:
   label_hide_content_of_the_email: "Hide the content of the email"
   unregistered_watchers_invalid_email_message: "Please enter a valid email address"
   unregistered_watchers_show_mail_history: "Show sent mail history"
+  unregistered_watchers_back_to_settings: "Back to plugin settings"
