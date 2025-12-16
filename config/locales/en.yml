@@ -28,3 +28,4 @@ en:
   unregistered_watchers_show_mail_history: "Show sent mail history"
   unregistered_watchers_back_to_settings: "Back to plugin settings"
   unregistered_watchers_same_notification_for_all_trackers: "Same notification for all trackers"
+  unregistered_watchers_different_message_for_trackers: "No, specify a different message for these trackers"

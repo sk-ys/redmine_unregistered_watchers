@@ -11,7 +11,7 @@
       <label class="block">
         <%= radio_button_tag 'project[unreg_watchers_all_trackers]', 0, !@project.unreg_watchers_all_trackers, :id => 'all_trackers_off',
                              :data => { :enables => '.selected_trackers input' } %>
-        Non, spécifier un message différent pour ces trackers :
+        <%= l(:unregistered_watchers_different_message_for_trackers) %> :
       </label>
       <% @project.trackers.sorted.each do |tracker| %>
         <label class="block selected_trackers" style="padding-left:2em;">
